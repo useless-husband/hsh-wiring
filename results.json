@@ -1,0 +1,13 @@
+{
+  "states": 2048,
+  "errors": 0,
+  "unique": 234,
+  "unique_sounding": 233,
+  "byPickups": {
+    "one": 9,
+    "two": 96,
+    "three": 128,
+    "mute": 1
+  },
+  "withToneCircuits": 8388
+}
